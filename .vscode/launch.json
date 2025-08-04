@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Meant2B App",
+            "request": "launch",
+            "mainClass": "com.mean2b.meant2b.App",
+            "projectName": "Meant2B"
+        }
+    ]
+}
